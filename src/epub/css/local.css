@@ -94,3 +94,14 @@ p span.i4{
 	text-indent: -1em;
 }
 /* End poetry */
+
+/* Letter */
+footer{
+	margin-top: 1em;
+	text-align: right;
+}
+
+[epub|type~="z3998:signature"]{
+	font-variant: small-caps;
+}
+/* End letter */
