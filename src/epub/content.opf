@@ -31,49 +31,54 @@
 		<dc:title id="title">The Emerald City of Oz</dc:title>
 		<meta property="file-as" refines="#title">Emerald City of Oz, The</meta>
 		<dc:subject id="subject-1">Oz (Imaginary place)--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-2">Fantasy literature</dc:subject>
+		<dc:subject id="subject-3">Voyages and travels--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-4">Uncles--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-5">Magic--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-6">Aunts--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-7">Kings and rulers--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-8">Battles--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-9">Good and evil--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-10">Animals, Mythical--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-11">Gale, Dorothy (Fictitious character)--Juvenile fiction</dc:subject>
+		<dc:subject id="subject-12">Princess Ozma (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
-		<dc:subject id="subject-2">Fantasy literature</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85047145</meta>
-		<dc:subject id="subject-3">Voyages and travels--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2010117633</meta>
-		<dc:subject id="subject-4">Uncles--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2010117320</meta>
-		<dc:subject id="subject-5">Magic--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008107181</meta>
-		<dc:subject id="subject-6">Aunts--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2009116198</meta>
-		<dc:subject id="subject-7">Kings and rulers--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2009128067</meta>
-		<dc:subject id="subject-8">Battles--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
-		<dc:subject id="subject-9">Good and evil--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008105340</meta>
-		<dc:subject id="subject-10">Animals, Mythical--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2009114988</meta>
-		<dc:subject id="subject-11">Gale, Dorothy (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">Unknown</meta>
-		<dc:subject id="subject-12">Princess Ozma (Fictitious character)--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-12">LCSH</meta>
 		<meta property="term" refines="#subject-12">Unknown</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="schema:genre">Children’s</meta>
+		<meta property="schema:genre">Fantasy</meta>
+		<meta id="collection-1" property="belongs-to-collection">Oz</meta>
+		<meta property="collection-type" refines="#collection-1">series</meta>
+		<meta property="group-position" refines="#collection-1">6</meta>
+		<meta property="schema:abstract">A young girl and her family move to a fairy country and tour its strange sights.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;Dorothy Gale and her family (Uncle Henry, Aunt Em, and Toto) move to the Emerald City from Kansas. They then embark on a tour of the Land of Oz with several friends and go on a variety of adventures. Meanwhile, the Nome King seeks revenge against Dorothy and Princess Ozma for the events of &lt;a href="https://standardebooks.org/ebooks/l-frank-baum/ozma-of-oz"&gt;&lt;i&gt;Ozma of Oz&lt;/i&gt;&lt;/a&gt;.&lt;/p&gt;
+			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/l-frank-baum"&gt;L. Frank Baum&lt;/a&gt; intended &lt;i&gt;The Emerald City of Oz&lt;/i&gt;, published in 1910, to be the final &lt;a href="https://standardebooks.org/collections/oz"&gt;Oz&lt;/a&gt; book, but he later went on to write eight more entries in the series.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/41667</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
+		<dc:source>https://archive.org/details/emeraldcityofoz00baum</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
 		<link href="https://en.wikipedia.org/wiki/The_Emerald_City_of_Oz" rel="schema:sameAs"/>
@@ -82,30 +87,33 @@
 		<link href="https://github.com/standardebooks/l-frank-baum_the-emerald-city-of-oz" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">L. Frank Baum</dc:creator>
 		<meta property="file-as" refines="#author">Baum, L. Frank</meta>
-		<meta property="schema:alternateName" refines="#author">CONTRIBUTOR_FULL_NAME</meta>
+		<meta property="schema:alternateName" refines="#author">Lyman Frank Baum</meta>
 		<link href="https://en.wikipedia.org/wiki/L._Frank_Baum" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n80110912.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<meta property="role" refines="#author" scheme="marc:relators">dto</meta>
+		<meta property="role" refines="#author" scheme="marc:relators">wpr</meta>
+		<dc:contributor id="artist">John R. Neill</dc:contributor>
+		<meta property="file-as" refines="#artist">Neill, John R.</meta>
+		<link href="https://en.wikipedia.org/wiki/John_R._Neill" refines="#artist" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n83134215.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
-		<link href="TRANSCRIBER_1_URL" refines="#transcriber-1" rel="schema:url"/>
+		<dc:contributor id="transcriber-1">Chris Curnow</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Curnow, Chris</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
-		<link href="TRANSCRIBER_2_URL" refines="#transcriber-2" rel="schema:url"/>
+		<dc:contributor id="transcriber-2">Joseph Cooper</dc:contributor>
+		<meta property="file-as" refines="#transcriber-2">Cooper, Joseph</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
-		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
+		<dc:contributor id="transcriber-3">Charlie Howard</dc:contributor>
+		<meta property="file-as" refines="#transcriber-3">Howard, Charlie</meta>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
+		<dc:contributor id="transcriber-4">Distributed Proofreaders</dc:contributor>
+		<meta property="file-as" refines="#transcriber-4">Distributed Proofreaders</meta>
+		<link href="https://www.pgdp.net/" refines="#transcriber-4" rel="schema:url"/>
+		<meta property="role" refines="#transcriber-4" scheme="marc:relators">trc</meta>
+		<dc:contributor id="producer-1">Alex Hedges</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Hedges, Alex</meta>
+		<link href="https://alexhedges.dev/" refines="#producer-1" rel="schema:url"/>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
