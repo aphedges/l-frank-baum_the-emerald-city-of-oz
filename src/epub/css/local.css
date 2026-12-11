@@ -53,18 +53,22 @@ section[epub|type~="preface"]{
 /* End preface top margin */
 
 /* Signs */
-.sign-1{
+#chapter-10 blockquote:nth-of-type(odd),
+#chapter-12 blockquote,
+#chapter-17 blockquote{
 	text-align: center;
 	text-transform: uppercase;
 }
 
-.sign-2{
+#chapter-10 blockquote b{
+	font-style: normal;
+	text-transform: uppercase;
+}
+
+#chapter-10 blockquote:nth-of-type(even),
+#chapter-19 blockquote:first-of-type{
 	font-style: italic;
 	text-align: center;
-}
-
-.sign-2 span{
-	text-transform: uppercase;
 }
 /* End signs */
 
